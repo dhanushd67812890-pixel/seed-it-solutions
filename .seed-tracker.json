@@ -25,7 +25,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.18-format-float-with-variable-precision",
-      "lastSolvedAt": "2026-12-17T16:27:19.143Z"
+      "lastSolvedAt": "2026-12-17T16:31:18.724Z"
     },
     "Q0.23": {
       "questionId": "Q0.23",
@@ -133,5 +133,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:30:58.825Z"
+  "lastSynced": "2026-12-17T16:31:18.724Z"
 }
