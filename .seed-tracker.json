@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-17T16:28:55.919Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-17T16:29:21.742Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T16:28:55.919Z"
+  "lastSynced": "2026-12-17T16:29:21.742Z"
 }
