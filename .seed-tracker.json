@@ -247,8 +247,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
       "lastSolvedAt": "2026-12-29T15:12:23.997Z"
+    },
+    "Q0.276": {
+      "questionId": "Q0.276",
+      "title": "Run Length Encoding",
+      "level": 1,
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Strings/Q0.276-run-length-encoding",
+      "lastSolvedAt": "2026-12-29T15:13:55.630Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T15:12:23.997Z"
+  "lastSynced": "2026-12-29T15:13:55.630Z"
 }
