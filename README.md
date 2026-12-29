@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-19%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-18-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-20%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-2-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-18-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 19 solutions
+- **JAVA**: 20 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.276 - Run Length Encoding](./Problems/Level-1/Strings/Q0.276-run-length-encoding) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.276-run-length-encoding) |
 | 2026-12-29 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
 | 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
 | 2026-12-26 | [Q0.180 - Reverse an Integer](./Problems/Level-1/General/Q0.180-reverse-an-integer) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.180-reverse-an-integer) |
@@ -37,7 +38,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (19 Problems)</b></summary>
+<summary><b>Level 1 (20 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) `Easy` · java
@@ -57,6 +58,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.180 — Reverse an Integer](./Problems/Level-1/General/Q0.180-reverse-an-integer) `Easy` · java
 - [Q0.181 — Check Palindrome Number](./Problems/Level-1/General/Q0.181-check-palindrome-number) `Easy` · java
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · java
+- [Q0.276 — Run Length Encoding](./Problems/Level-1/Strings/Q0.276-run-length-encoding) `Beginner` · java
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · java
 
 </details>
